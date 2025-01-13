@@ -1,11 +1,11 @@
 <script setup lang="ts">
-const date = new Date();
+const anoAtual = new Date().getFullYear();
 </script>
 
 <template>
-  <footer class="footer fixed bottom-0 bg-primary footer-center text-base-content p-2">
+  <footer class="footer fixed bottom-0 bg-primary footer-center text-base-content p-1">
     <aside>
-      <p>© SIGA PUC Rio {{ date.getFullYear() }}</p>
+      <p>© SIGA PUC Rio {{ anoAtual }}</p>
     </aside>
   </footer>
 </template>

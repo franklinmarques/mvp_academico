@@ -3,7 +3,7 @@ export default {
         require("@tailwindcss/typography"),
         require("daisyui"),
     ],
-    darkMode: false,
+    darkMode: true,
     theme: {
         fontFamily: {
             sans: ['Helvetica Neue', 'Helvetica', 'Arial', 'sans-serif'],

@@ -10,7 +10,8 @@ defineProps({
 </script>
 
 <template>
-  <div class="breadcrumbs text-sm bg-gray-300 mb-3 px-4 py-2">
+  <div class="breadcrumbs text-sm">
+<!--  <div class="breadcrumbs text-sm bg-gray-300 mb-3 px-4 py-2">-->
     <ul>
       <li>
         <NuxtLink to="/" class="link-primary">Página Inicial</NuxtLink>
@@ -18,4 +19,5 @@ defineProps({
       <li>{{ currentPage }}</li>
     </ul>
   </div>
+  <div class="divider mt-0"/>
 </template>

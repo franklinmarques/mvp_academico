@@ -1,19 +1,10 @@
-const menu = [
-  {
-    summary: 'Alocação de sala',
-    details: [
-      {
-        link: 'sala-aula/alunos',
-        text: 'Alunos'
-      },
-      {
-        link: 'sala-aula/responsavel',
-        text: 'Responsável'
-      }
-    ]
-  }
-];
+// import {useSupabaseClient} from "@nuxtjs/supabase/dist/runtime/composables/useSupabaseClient";
+//
+// const client = useSupabaseClient();
+// const {data} = await useAsyncData('admin_menu', async() => {
+//   return client.from('admin_menu');
+// });
 
 export default defineEventHandler(async () => {
-  return menu
+  return 'data'
 })

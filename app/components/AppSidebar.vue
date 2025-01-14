@@ -4,12 +4,12 @@ const menu = [
     summary: 'Alocação de Sala',
     details: [
       {
-        link: 'sala-aula/alunos',
+        link: '/sala-aula/alunos',
         text: 'Alunos'
       },
       {
-        link: 'sala-aula/responsavel',
-        text: 'Responsável'
+        link: '/sala-aula/responsaveis',
+        text: 'Responsáveis'
       }
     ]
   },
@@ -17,12 +17,33 @@ const menu = [
     summary: 'Arquivo Morto',
     details: [
       {
-        link: 'arquivo/aluno',
-        text: 'Aluno'
+        link: '/arquivo/alunos',
+        text: 'Alunos'
       },
       {
-        link: 'arquivo/curso',
-        text: 'Curso'
+        link: '/arquivo/cursos',
+        text: 'Cursos'
+      }
+    ]
+  },
+  {
+    summary: 'Sistema',
+    details: [
+      {
+        link: '/admin/menu',
+        text: 'Menu'
+      },
+      {
+        link: '/admin/menu-operacao',
+        text: 'Menu Operação'
+      },
+      {
+        link: '/admin/papeis',
+        text: 'Papéis'
+      },
+      {
+        link: '/admin/usuarios',
+        text: 'Usuários'
       }
     ]
   }
@@ -48,6 +69,9 @@ const menu = [
               </li>
             </ul>
           </details>
+        </li>
+        <li>
+          <NuxtLink to="/login" class="btn-primary">Sair</NuxtLink>
         </li>
       </ul>
     </div>

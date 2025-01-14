@@ -4,10 +4,16 @@ export default defineNuxtConfig({
   future: {compatibilityVersion: 4},
   devtools: {enabled: true},
   modules: [
-    '@nuxt/eslint',
     '@nuxtjs/tailwindcss',
+    '@nuxtjs/supabase',
+    '@nuxt/eslint',
     '@nuxt/icon',
-    '@nuxt/image'
+    '@nuxt/image',
   ],
-  css: ['~/assets/css/main.css']
+  css: ['~/assets/css/main.css'],
+  supabase: {
+    redirect: false
+    // url: process.env.NUXT_PUBLIC_SUPABASE_URL,
+    // key: process.env.NUXT_PUBLIC_SUPABASE_KEY,
+  }
 })

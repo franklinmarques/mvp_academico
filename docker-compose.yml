@@ -1,0 +1,21 @@
+services:
+  rest:
+    image: postgrest/postgrest
+    environment:
+      PGRST_JWT_SECRET: ${JWT_SECRET}
+  studio:
+    image: supabase/studio
+    environment:
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+storage:
+  environment:
+    STORAGE_BACKEND=s3
+    GLOBAL_S3_BUCKET=name-of-your-s3-bucket
+    REGION=region-of-your-s3-bucket
+# Comment or remove the supavisor section of the docker-compose file
+#  supavisor:
+#    ports:
+# ...
+db:
+  ports:
+    - ${POSTGRES_PORT}:${POSTGRES_PORT}

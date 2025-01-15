@@ -10,6 +10,6 @@ const props = defineProps({
   <div class="text-center">
     <h1>Erro {{ error?.statusCode }}</h1>
     <h2>{{ error?.statusMessage }}</h2>
-    <a class="btn btn-neutral" href="/">Go back home</a>
+    <NuxtLink class="btn btn-neutral" to="/">Go back home</NuxtLink>
   </div>
 </template>

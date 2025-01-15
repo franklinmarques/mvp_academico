@@ -4,11 +4,11 @@ const menu = [
     summary: 'Alocação de Sala',
     details: [
       {
-        link: '/sala-aula/alunos',
+        link: '/sala-de-aula/alunos',
         text: 'Alunos'
       },
       {
-        link: '/sala-aula/responsaveis',
+        link: '/sala-de-aula/responsaveis',
         text: 'Responsáveis'
       }
     ]

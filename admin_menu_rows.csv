@@ -1,0 +1,107 @@
+id,name,name_unique,parent,route,permission,order,data,created_by,created_at,updated_by,updated_at
+1,Avaliação,9dc8b6822bbe18bc3a39780c3059892d,,,avaliacao.parent,3,2019-04-11 15:42:33,,2019-04-11 15:42:33,,2019-04-11 15:42:33
+2,Avaliações,f91aa391b247360c5d63672eb423f2b2,1,/academico/avaliacao/gerenciar-avaliacao,academico.avaliacao.gerenciar-avaliacao.listar,8,2019-04-11 15:42:33,,2019-04-11 15:42:33,,2019-04-11 15:42:33
+5,Escala,c5623f47c35d021f62b4556709a66039,1,/academico/avaliacao/gerenciar-escala,academico.avaliacao.gerenciar-escala.listar,1,2019-04-11 15:42:33,,2019-04-11 15:42:33,,2019-04-11 15:42:33
+6,Pergunta,0cd1329c8cf87d45e1da074535e727e4,1,/academico/avaliacao/gerenciar-pergunta,academico.avaliacao.gerenciar-pergunta.listar,2,2019-04-11 15:42:33,,2019-04-11 15:42:33,,2019-04-11 15:42:33
+10,Resposta,211c70386f115903ddad0e60ec73fd7c,1,/academico/avaliacao/resposta,academico.avaliacao.resposta.listar,9,2019-04-11 15:42:34,,2019-04-11 15:42:34,,2019-04-11 15:42:34
+11,Sugestão,6b353125382bfe9fc93b4a59868ffcc3,1,/academico/avaliacao/sugestao,academico.avaliacao.sugestao.listar,9,2019-04-11 15:42:34,,2019-04-11 15:42:34,,2019-04-11 15:42:34
+12,Inscrições,fb7c371b09c5aa01bbf3d42e30dbd23e,,,academico.parent,11,2019-04-11 15:42:34,,2019-04-11 15:42:34,,2019-04-11 15:42:34
+15,Ger. Aperfeiçoamento,f42c19ea2c63c3af3fc053c9d4a58420,12,/academico/inscricao/gerenciar-inscricao/aperfeicoamento,academico.inscricao.gerenciar-inscricao.aperfeicoamento,3,2019-04-11 15:42:34,,2019-04-11 15:42:34,,2019-04-11 15:42:34
+16,Candidato,6a4b89096272df10f7261714b21d6580,12,/academico/inscricao/candidato,academico.inscricao.candidato.listar,17,2019-04-11 15:42:34,,2019-04-11 15:42:34,,2019-04-11 15:42:34
+17,Curso,efecb371dd2208f6476d817c1ed74614,12,/academico/inscricao/curso,academico.inscricao.curso.listar,11,2019-04-11 15:42:34,,2019-04-11 15:42:34,,2019-04-11 15:42:34
+19,Ger. Curso Livre,353cad47feda19b85264cc742116ac6f,12,/academico/inscricao/gerenciar-inscricao/curso-livre,academico.inscricao.gerenciar-inscricao.curso-livre,5,2019-04-11 15:42:34,,2019-04-11 15:42:34,,2019-04-11 15:42:34
+20,Documentação,bc591132e2c4d691a317893d6a59285a,12,/academico/inscricao/documentacao,academico.inscricao.documentacao.listar,20,2019-04-11 15:42:34,,2019-04-11 15:42:34,,2019-04-11 15:42:34
+21,Entrevista,278b89a28918b2c24e2a1ef3a88f68c6,12,/academico/inscricao/entrevista,academico.inscricao.entrevista.listar,6,2019-04-11 15:42:34,,2019-04-11 15:42:34,,2019-04-11 15:42:34
+23,Feriado,68f22f4bef78b9fce2dd95d22623764a,12,/academico/inscricao/feriado,academico.inscricao.feriado.listar,9,2019-04-11 15:42:34,,2019-04-11 15:42:34,,2019-04-11 15:42:34
+25,Ger. Formação,a45c53190b7100ebb957e9f9130cb243,12,/academico/inscricao/gerenciar-inscricao/formacao,academico.inscricao.gerenciar-inscricao.formacao,4,2019-04-11 15:42:34,,2019-04-11 15:42:34,,2019-04-11 15:42:34
+26,Ger. Fale Coordenador,580e2792994af14fe55ee38b3683afab,12,/academico/inscricao/gerenciar-fale-com-coordenador,academico.inscricao.gerenciar-fale-com-coordenador.listar,7,2019-04-11 15:42:34,,2019-04-11 15:42:34,,2019-04-11 15:42:34
+27,Horários Professor,7d2a88640112999d2459ff42d2fd943e,12,/academico/inscricao/horario-professor,academico.inscricao.horario-professor.listar,18,2019-04-11 15:42:34,,2019-04-11 15:42:34,,2019-04-11 15:42:34
+28,Insc. Internacional,74e0921a483a13e8790fc03124b58692,12,/academico/inscricao/internacional,academico.inscricao.internacional.listar,19,2019-04-11 15:42:34,,2019-04-11 15:42:34,,2019-04-11 15:42:34
+29,Ger. Internacional,907365ae491f6e22fe17977a095de1fe,12,/academico/inscricao/gerenciar-inscricao/internacional,academico.inscricao.gerenciar-inscricao.internacional,6,2019-04-11 15:42:34,,2019-04-11 15:42:34,,2019-04-11 15:42:34
+30,Pgto Pré Matrícula,9985b664bb7fbfbeed3ca32073f40af5,12,/academico/inscricao/matricula,academico.inscricao.matricula.listar,6,2019-04-11 15:42:34,,2019-04-11 15:42:34,,2019-04-11 15:42:34
+32,Ger. Mba,fea7dbc2f00d5e0459c5eba6cf3cb621,12,/academico/inscricao/gerenciar-inscricao/mba,academico.inscricao.gerenciar-inscricao.mba,2,2019-04-11 15:42:34,,2019-04-11 15:42:34,,2019-04-11 15:42:34
+34,Ger. Mest. Acadêmico,f393695480b484952732795e1785ea3b,12,/academico/inscricao/gerenciar-inscricao/mestrado-academico,academico.inscricao.gerenciar-inscricao.mestrado-academico,8,2019-04-11 15:42:34,,2019-04-11 15:42:34,,2019-04-11 15:42:34
+36,Ger. Mest. Profissional,57845cfb88046d236ff17222207aac4f,12,/academico/inscricao/gerenciar-inscricao/mestrado-profissional,academico.inscricao.gerenciar-inscricao.mestrado-profissional,9,2019-04-11 15:42:35,,2019-04-11 15:42:35,,2019-04-11 15:42:35
+37,Meta SGU,c535df0eb82ac77aee99a7628ee60544,12,/academico/inscricao/metasgu,academico.inscricao.metasgu.listar,8,2019-04-11 15:42:35,,2019-04-11 15:42:35,,2019-04-11 15:42:35
+38,Período,8df2b0935ddc1c386b4fe72a3b321161,12,/academico/inscricao/periodo,academico.inscricao.periodo.listar,15,2019-04-11 15:42:35,,2019-04-11 15:42:35,,2019-04-11 15:42:35
+39,Processo Seleção,3ede7395d65887bf69d81948345d657a,12,/academico/inscricao/processo-selecao,academico.inscricao.processo-selecao.listar,16,2019-04-11 15:42:35,,2019-04-11 15:42:35,,2019-04-11 15:42:35
+40,Professor,322cb471bec2cd13585deb9fd868fccc,12,/academico/inscricao/professor,academico.inscricao.professor.listar,12,2019-04-11 15:42:35,,2019-04-11 15:42:35,,2019-04-11 15:42:35
+41,Tipo Professor,89edd33eeab86e0f6f1063efa36cf5f8,12,/academico/inscricao/professor-tipo,academico.inscricao.professor-tipo.listar,10,2019-04-11 15:42:35,,2019-04-11 15:42:35,,2019-04-11 15:42:35
+42,Tipo Curso,6b6074ed52f67c0df66c4867b30a2beb,12,/academico/inscricao/tipo-curso,academico.inscricao.tipo-curso.listar,10,2019-04-11 15:42:35,,2019-04-11 15:42:35,,2019-04-11 15:42:35
+43,Turno,9a92cee8a47b552a9fac2c932e45df65,12,/academico/inscricao/turno,academico.inscricao.turno.listar,14,2019-04-11 15:42:35,,2019-04-11 15:42:35,,2019-04-11 15:42:35
+44,Monitoria,999356403be1090856573be1d3bb31e2,,,monitoria.parent,12,2019-04-11 15:42:35,,2019-04-11 15:42:35,,2019-04-11 15:42:35
+45,Curso,efecb371dd2208f6476d817c1ed74615,44,/academico/monitoria/gerenciar-curso,academico.monitoria.gerenciar-curso.listar,4,2019-04-11 15:42:35,,2019-04-11 15:42:35,,2019-04-11 15:42:35
+46,Disciplina,48956344cf9e2a0b41cdc26261d0c7b3,44,/academico/monitoria/gerenciar-disciplina,academico.monitoria.gerenciar-disciplina.listar,2,2019-04-11 15:42:35,,2019-04-11 15:42:35,,2019-04-11 15:42:35
+47,Horários,53a9b07a73b4998a5c0551155842e623,44,/academico/monitoria/gerenciar-horarios-monitoria,academico.monitoria.gerenciar-horarios-monitoria.listar,,2019-04-11 15:42:35,,2019-04-11 15:42:35,,2019-04-11 15:42:35
+48,Ger. Inscrições,693d8206888d2f280f38b03fd67dcbd2,44,/academico/monitoria/gerenciar-inscricao,academico.monitoria.gerenciar-inscricao.listar,5,2019-04-11 15:42:35,,2019-04-11 15:42:35,,2019-04-11 15:42:35
+49,Período,8df2b0935ddc1c386b4fe72a3b321162,44,/academico/monitoria/gerenciar-periodo,academico.monitoria.gerenciar-periodo.listar,1,2019-04-11 15:42:35,,2019-04-11 15:42:35,,2019-04-11 15:42:35
+50,Processo Seleção,3ede7395d65887bf69d81948345d657b,44,/academico/monitoria/gerenciar-processo-selecao,academico.monitoria.gerenciar-processo-selecao.listar,5,2019-04-11 15:42:35,,2019-04-11 15:42:35,,2019-04-11 15:42:35
+51,Professor,322cb471bec2cd13585deb9fd868fccd,44,/academico/monitoria/gerenciar-professor,academico.monitoria.gerenciar-professor.listar,3,2019-04-11 15:42:35,,2019-04-11 15:42:35,,2019-04-11 15:42:35
+53,Sistema,e3afed0047b08059d0fada10f400c1e5,,,admin.parent,14,2019-04-11 15:42:35,,2019-04-11 15:42:35,,2019-04-11 15:42:35
+54,Menu,b61541208db7fa7dba42c85224405911,53,/admin/menu,admin.menu.listar,,2019-04-11 15:42:35,,2019-04-11 15:42:35,,2019-04-11 15:42:35
+55,Menu Operação,be531bbfbe7ba27e4c14dc164407388a,53,/admin/menu-operacao,admin.menu-operacao.listar,,2019-04-11 15:42:35,,2019-04-11 15:42:35,,2019-04-11 15:42:35
+56,Papel,54dc7aa076455de72474a3b54aa0d57e,53,/admin/papel,admin.papel.listar,,2019-04-11 15:42:35,,2019-04-11 15:42:35,,2019-04-11 15:42:35
+57,Usuários,a01693a5d327dc18d462cc2cab7d4007,53,/admin/usuario,admin.usuario.listar,,2019-04-11 15:42:35,,2019-04-11 15:42:35,,2019-04-11 15:42:35
+58,Arquivo Morto,97aa4a8fa75f184b7108ea7cf748bfae,,,arquivo.parent,1,2019-04-11 15:42:35,,2019-04-11 15:42:35,,2019-04-11 15:42:35
+59,Aluno,ca7c2f5f31052a4dcbc56d13d4f5a799,58,/arquivo/aluno,arquivo.aluno.listar,,2019-04-11 15:42:35,,2019-04-11 15:42:35,,2019-04-11 15:42:35
+60,Curso,efecb371dd2208f6476d817c1ed74616,58,/arquivo/curso,arquivo.curso.listar,,2019-04-11 15:42:35,,2019-04-11 15:42:35,,2019-04-11 15:42:35
+61,Documento Aluno,f356d9f2a96b0028f40b1493871d26cf,58,/arquivo/documento-aluno,arquivo.documento-aluno.listar,,2019-04-11 15:42:35,,2019-04-11 15:42:35,,2019-04-11 15:42:35
+62,Documento Turma,6c8f53005da22f7686a8dc2be7a364aa,58,/arquivo/documento-turma,arquivo.documento-turma.listar,,2019-04-11 15:42:36,,2019-04-11 15:42:36,,2019-04-11 15:42:36
+63,Turma,34fba4982631140f7e3ed12734da1caf,58,/arquivo/turma,arquivo.turma.listar,,2019-04-11 15:42:36,,2019-04-11 15:42:36,,2019-04-11 15:42:36
+64,Ativid. Complementares,5f023f9a37b5501dbc6621ea907a166f,,,atividadescomplementares.parent,2,2019-04-11 15:42:36,,2019-04-11 15:42:36,,2019-04-11 15:42:36
+65,Aluno,ca7c2f5f31052a4dcbc56d13d4f5a790,64,/atividadescomplementares/aluno,atividadescomplementares.aluno.listar,,2019-04-11 15:42:36,,2019-04-11 15:42:36,,2019-04-11 15:42:36
+69,Carreira,6e145a8c51f5964f065a661cbdff9a48,,,carreira.parent,6,2019-04-11 15:42:36,,2019-04-11 15:42:36,,2019-04-11 15:42:36
+70,Atividade,964bb7d903ff665b3655fa03eb355105,69,/carreira/atividade,carreira.atividade.listar,,2019-04-11 15:42:36,,2019-04-11 15:42:36,,2019-04-11 15:42:36
+71,Inscrições,e4c786c6dc596d0d63bdd875bc8b824d,69,/carreira/inscricao,carreira.inscricao.listar,,2019-04-11 15:42:36,,2019-04-11 15:42:36,,2019-04-11 15:42:36
+72,Empresas Parceiras,e9df301320934272d77c10b6fd686aac,,,convenio.parent,9,2019-04-11 15:42:36,,2019-04-11 15:42:36,,2019-07-24 14:18:10
+75,Eventos,d5559420f79579b9aa701a202c4bc7eb,,,evento.parent,10,2019-04-11 15:42:36,,2019-04-11 15:42:36,,2019-04-11 15:42:36
+77,Departamento,8295f968e1676d62158d33a57b26963b,75,/evento/departamento,evento.departamento.listar,,2019-04-11 15:42:36,,2019-04-11 15:42:36,,2019-04-11 15:42:36
+78,Ger. Evento,d5559420f79579b9aa701a202c4bc7ec,75,/evento/evento,evento.evento.listar,,2019-04-11 15:42:36,,2019-04-11 15:42:36,,2019-04-11 15:42:36
+82,Relatórios,abcfa8283be69e6632a1f6caab711c21,,,relatorio.parent,13,2019-04-11 15:42:36,,2019-04-11 15:42:36,,2019-04-11 15:42:36
+83,Avaliação,9dc8b6822bbe18bc3a39780c3059892e,82,/relatorio/avaliacao,relatorio.avaliacao.listar,,2019-04-11 15:42:36,,2019-04-11 15:42:36,,2019-04-11 15:42:36
+86,Inscrições,e4c786c6dc596d0d63bdd875bc8b824e,82,/relatorio/inscricao,relatorio.inscricao.listar,,2019-04-11 15:42:37,,2019-04-11 15:42:37,,2019-04-11 15:42:37
+87,Controle de Acesso,aa8672d1e4ee44aeef7d095963865f56,,,usuario.parent,7,2019-04-11 15:42:37,,2019-04-11 15:42:37,,2019-04-11 15:42:37
+88,Ger. Solicitações,028dd0f3f49f10be0954fb76330aedf9,87,/usuario/gerenciar-solicitacoes,usuario.gerenciar-solicitacoes.listar,,2019-04-11 15:42:37,,2019-04-11 15:42:37,,2019-04-11 15:42:37
+89,Professor não Vinculado,5ae926433c6c6ad838973367da1cee5e,87,/usuario/professor-nao-vinculado,usuario.professor-nao-vinculado.listar,,2019-04-11 15:42:37,,2019-04-11 15:42:37,,2019-04-11 15:42:37
+90,Utilidade,653b5ca48f0836b736fbd0efd283501f,,,utilidade.parent,13,2019-04-11 15:42:37,,2019-04-11 15:42:37,,2019-04-11 15:42:37
+92,Tipo,4f427c1457e02bce80e83252111fd27d,87,/usuario/gerenciar-tipo,usuario.gerenciar-tipo.listar,,2019-04-11 15:42:37,,2019-04-11 15:42:37,,2019-04-11 15:42:37
+106,Disciplina,48956344cf9e2a0b41cdc26261d0c7b4,12,/academico/inscricao/disciplina,academico.inscricao.disciplina.listar,13,2019-05-07 15:36:21,,2019-05-07 15:36:21,,2019-05-07 15:36:21
+109,Usuário Extraordinário,306252c4fe3939fc83308cb2d6e889eb,87,/usuario/gerenciar-usuario-extraordinario,usuario.gerenciar-usuario-extraordinario.listar,,2019-06-14 11:33:09,,2019-06-14 11:33:09,,2019-06-14 11:33:09
+110,Área,2910f719538f9eb4fe633827cc6de0e8,75,/evento/area,evento.area.listar,,2019-07-16 14:29:43,,2019-07-16 14:29:43,,2019-07-16 14:29:43
+111,CRM,01d3fccafdd317b776011bfd3a695ce7,,,,8,2019-07-16 14:29:44,,2019-07-16 14:29:44,,2019-07-16 14:29:44
+112,Tag,c101058e7ea21bbbf2a5ac893088e90b,111,/crm/tag,crm.tag.listar,,2019-07-16 14:29:44,,2019-07-16 14:29:44,,2019-07-16 14:29:44
+116,Empresa com Desconto,709d6c0ab5762b16016232594313bba3,72,/convenio/empresa/empresas-conveniadas,convenio.empresa.empresas-conveniadas,1,2019-07-22 15:52:34,,2019-07-22 15:52:34,,2019-07-22 15:52:34
+117,Empresa sem Desconto,5ecff0ad63413d6b3463b483b6e3a365,72,/convenio/empresa/empresas-nao-conveniadas,convenio.empresa.empresas-nao-conveniadas,1,2019-07-22 15:52:34,,2019-07-22 15:52:34,,2019-07-22 15:52:34
+122,Contato,1bd66dd4d75b3a0117181864dabd6f63,111,/crm/contato,crm.contato.listar,,2019-07-24 17:15:21,,2019-07-24 17:15:21,,2019-07-24 17:15:21
+123,Exportar,7531cff475ec622c6f853b863aa68de2,111,/crm/contato/exportar,crm.contato.exportar,,2019-07-24 17:15:21,,2019-07-24 17:15:21,,2019-07-24 17:15:21
+124,Ger. Fale Coordenador Mestrado,dfaa4259fe69ac5cff714deb08218bcd,12,/academico/inscricao/gerenciar-fale-com-coordenador-mestrado,academico.inscricao.gerenciar-fale-com-coordenador.listar,20,2019-04-11 18:42:34,,,,
+125,Alocação de Sala,8dc02e1ccf0b9b5426c634116b4a5fd1,,,,,2020-02-27 14:29:57,,2020-02-27 14:29:57,,2020-02-27 14:29:57
+127,Alocação de Salas,6f5ca44fda6afe1b22eeccdfbf724502,125,/salaaula/cronograma,salaaula.cronograma.listar,7,2020-02-27 14:29:57,,2020-02-27 14:29:57,jefferson.costa,2020-04-19 18:48:46
+128,Equipamento,396b4515e0db16d293fbb0c5347cc578,125,/salaaula/equipamento,salaaula.equipamento.listar,3,2020-02-27 14:29:57,,2020-02-27 14:29:57,,2020-02-27 14:29:57
+129,Feriado,7f742a1e14e2213c99f756fdd338dcd7,125,/salaaula/feriado,salaaula.feriado.listar,2,2020-02-27 14:29:58,,2020-02-27 14:29:58,,2020-02-27 14:29:58
+130,Sala,7ecb8b41537521ad2a92e8ee2e5c3547,125,/salaaula/sala,salaaula.sala.listar,6,2020-02-27 14:29:58,,2020-02-27 14:29:58,,2020-02-27 14:29:58
+131,Tipo de Sala,35f1cc2e7a5a6429cdf4e66bdc432d30,125,/salaaula/tipo,salaaula.tipo.listar,4,2020-02-27 14:29:58,,2020-02-27 14:29:58,,2020-02-27 14:29:58
+132,Turma,df0459d746d1693b5b6e7860abb0b016,125,/salaaula/turma,salaaula.turma.listar,5,2020-02-27 14:29:58,,2020-02-27 14:29:58,,2020-02-27 14:29:58
+135,Turno,b736a661bdb7e86d963f329790d7471c,125,/salaaula/turno,salaaula.turno.listar,1,2020-02-27 14:29:58,,2020-02-27 14:29:58,,2020-02-27 14:29:58
+136,Status,f50439cf5bb25caeea3cc9b1d0cd6602,125,/salaaula/status,salaaula.status.listar,1,2020-02-27 14:29:58,,2020-02-27 14:29:58,,2020-02-27 14:29:58
+140,Software,b606732468949965be923aae51b37aa3,125,/salaaula/software,salaaula.software.listar,3,2020-02-28 14:12:58,,2020-02-28 14:12:58,,2020-02-28 14:12:58
+142,Cons. Alocação de Salas,d8c825fd32113b82dc0f183a19a548ff,125,/salaaula/painel/cronograma,salaaula.painel.cronograma,11,2020-03-03 14:20:44,jefferson.costa,2020-03-03 14:20:44,jefferson.costa,2020-04-19 19:32:16
+143,Tipo de Alocação,61ba2ba53d79dbb3f74a7e7bc2032602,125,/salaaula/tipo-alocacao,salaaula.tipo-alocacao.listar,4,2020-03-09 14:10:22,,2020-03-09 14:10:22,jefferson.costa,2020-04-19 19:32:51
+147,Curso,d41d8cd98f00b204e9800998ecf84278,125,/academico/inscricao/curso,academico.inscricao.curso.listar,1,2020-04-09 16:17:58,jefferson.costa,2020-04-09 16:17:58,jefferson.costa,2020-04-15 09:01:36
+148,Período,d41d8cd98f00b204e9800998ecf84279,125,/academico/inscricao/periodo,academico.inscricao.periodo.listar,0,2020-04-09 17:15:50,jefferson.costa,2020-04-09 17:15:50,jefferson.costa,2020-04-09 17:15:50
+149,Disciplina,d41d8cd98f00b204e9800998ecf8427a,125,/academico/inscricao/disciplina,academico.inscricao.disciplina.listar,1,2020-04-09 17:16:21,jefferson.costa,2020-04-09 17:16:21,jefferson.costa,2020-04-15 09:01:57
+151,Agenda de Alocação de Salas,d41d8cd98f00b204e9800998ecf8427b,125,/salaaula/agenda,salaaula.agenda.listar,7,2020-04-16 14:42:24,jefferson.costa,2020-04-16 14:42:24,jefferson.costa,2020-04-19 18:50:41
+152,Aluno,bb090cc065b4f0b1132d83fbb5c76691,125,/salaaula/aluno,salaaula.aluno.listar,,2020-04-19 18:09:39,,2020-04-19 18:09:39,,2020-04-19 18:09:39
+153,Responsável,d41d8cd98f00b204e9800998ecf8427c,125,/salaaula/responsavel,salaaula.responsavel.listar,,2020-04-19 18:53:30,jefferson.costa,2020-04-19 18:53:30,jefferson.costa,2020-04-19 18:53:30
+154,Professor,121830c4a6abe4d7bb6a9c51eeca7775,125,/salaaula/professor,salaaula.professor.listar,,2020-04-20 14:28:09,,2020-04-20 14:28:09,,2020-04-20 14:28:09
+155,Ger. Inscrição,d41d8cd98f00b204e9800998ecf8427d,12,/academico/inscricao/gerenciar-inscricao/listar,academico.inscricao.gerenciar-inscricao.listar,,2020-04-24 23:44:40,jefferson.costa,2020-04-24 23:44:40,jefferson.costa,2020-04-24 23:44:40
+156,Ger. Cursos Online,789e0f529ab7dc33d185ce6dcd8f8685,12,/academico/inscricao/gerenciar-inscricao/iag-digital,academico.inscricao.gerenciar-inscricao.iag-digital,0,2020-06-10 14:41:46,,2020-06-10 14:41:46,jefferson.costa,2020-07-03 14:15:11
+157,Pgto Cursos Online,11c6b94d514f251100a600bac960f028,12,/academico/inscricao/matricula-iag-digital,academico.inscricao.matricula-iag-digital.listar,1,2020-07-09 11:02:14,,2020-07-09 11:02:14,,2020-07-09 11:02:14
+158,Usuário Telegram,d41d8cd98f00b204e9800998ecf8427e,87,/usuario/telegram,usuario.telegram,,2020-08-06 09:36:29,jefferson.costa,2020-08-06 09:36:29,jefferson.costa,2020-08-06 09:36:29
+159,Inscrições,fb7c371b09c5aa01bbf3d42e30dbd23f,,,,,2020-09-21 12:14:53,,2020-09-21 12:14:53,,2020-09-21 12:14:53
+160,Empresa,9bc720ee848837cb54773b0888d1aec6,12,/academico/inscricao/empresa,academico.inscricao.empresa.listar,,2020-09-21 12:14:53,,2020-09-21 12:14:53,,2020-09-21 12:14:53
+161,Pgto Empresa,f41d2d8cd7514845a894a09c21cb8818,12,/academico/inscricao/matricula-empresa,academico.inscricao.matricula-empresa.listar,,2020-09-21 12:14:53,,2020-09-21 12:14:53,,2020-09-21 12:14:53
+162,Edição,1622f070056fdc583a8d86beaff72d58,12,/academico/inscricao/edicao,academico.inscricao.edicao.listar,,2021-02-17 12:44:36,,2021-02-17 12:44:36,,2021-02-17 12:44:36
+163,Painel de Aulas/Eventos,d41d8cd98f00b204e9800998ecf8427f,125,/salaaula/painel/listar,salaaula.painel.listar,10,2020-03-09 17:47:22,jefferson.costa,2020-03-09 17:47:22,jefferson.costa,2020-03-09 17:47:22
+164,Endereço,09bbd417bb11c3de736be8f051144fd8,12,/academico/inscricao/endereco,academico.inscricao.endereco.listar,,2022-06-20 15:30:05,,2022-06-20 15:30:07,,2022-06-20 15:30:07
+165,Convidados,d83c5d6a4e5da677be5dd88e0e9a8843,125,/salaaula/solicitante/listar,salaaula.solicitante.listar,11,2020-03-09 20:47:22,jefferson.costa,2020-03-09 20:47:22,jefferson.costa,2020-03-09 20:47:22

@@ -12,25 +12,31 @@ const theme = ref('');
 
 function themeChange(theme: string) {
   theme.value = theme;
-console.log(theme);
+  console.log(theme);
 }
 </script>
 
 <template>
   <div class="dropdown dropdown-end">
     <div tabindex="0" role="button" class="btn btn-ghost rounded-btn">
-      <Icon size="1.8rem" name="ph:circle-half-fill"/>
+      <Icon size="1.5rem" name="ph:monitor"/>
     </div>
-    <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-4 w-52 p-2 shadow">
+    <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-4 w-36 p-2 shadow">
       <li><a role="button" tabindex="-1" @click="themeChange('light')">
         <Icon size="1.4rem" name="ph:sun"/>
-        Modo claro <div class="badge">{{ theme === 'light' ? '1' : '' }}</div></a></li>
+        Claro
+        <Icon v-if="theme === 'light'" size="1.4rem" name="ph:check-bold"/>
+      </a></li>
       <li><a role="button" tabindex="-1" @click="themeChange('dark')">
         <Icon size="1.4rem" name="ph:moon"/>
-        Modo escuro  <div class="badge">{{ theme === 'dark' ? '1' : '' }}</div></a></li>
+        Escuro
+        <Icon v-if="theme === 'dark'" size="1.4rem" name="ph:check-bold"/>
+      </a></li>
       <li><a role="button" tabindex="-1" @click="themeChange('')">
-        <Icon size="1.4rem" name="ph:circle-half-fill"/>
-        Modo automático  <div class="badge">{{ theme === '' ? '1' : '' }}</div></a></li>
+        <Icon size="1.4rem" name="ph:monitor"/>
+        Sistema
+        <Icon v-if="theme === ''" size="1.4rem" name="ph:check-bold"/>
+      </a></li>
     </ul>
   </div>
 </template>

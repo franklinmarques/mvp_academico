@@ -10,7 +10,7 @@ async function signOut(): Promise<void> {
 </script>
 
 <template>
-  <nav class="navbar sticky flex justify-between top-0 z-50 bg-primary text-primary-content">
+  <nav class="navbar sticky flex justify-between top-0 z-50 bg-primary text-primary-content shadow-md">
     <div class="w-full flex items-center justify-between">
       <NuxtImg src="/logo-puc_iag_siga.png" width="auto" height="48" usemap="#logo-puc_iag_siga"/>
       <map name="logo-puc_iag_siga">

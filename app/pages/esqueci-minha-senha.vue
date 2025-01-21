@@ -17,7 +17,7 @@ async function enviarMatricula() {
 <template>
   <NuxtLayout name="guest">
     <img class="max-w-xl h-32" src="/logo.png" alt="logo">
-    <div class="card bg-secondary text-secondary-content p-6 mb-32 h-325 space-y-4 md:space-y-6 sm:p-8 shadow-lg">
+    <div class="card bg-secondary text-secondary-content p-6 mb-32 h-325 space-y-4 md:space-y-6 sm:p-8 shadow-xl">
       <h5 class="text-center text-lg mb-5 leading-tight tracking-tight">
         <strong>S.I.G.A.</strong><br>
         Sistema Integrado de Gestão Acadêmica

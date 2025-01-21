@@ -10,9 +10,12 @@
         <AppSidebar/>
       </div>
       <div class="divider divider-horizontal mx-0 h-screen"/>
-      <main class="grow px-2 py-3 mr-1 overflow-y-auto">
-        <slot/>
-      </main>
+      <div class="flex-none">
+        <main
+          class="fixed w-full overflow-y-auto h-screen grow px-2 py-3 mr-1 max-w-[calc(100vw-276px)] max-h-[calc(100vh-92px)]">
+          <slot/>
+        </main>
+      </div>
     </div>
     <AppFooter/>
   </div>

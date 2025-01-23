@@ -18,8 +18,8 @@
               <form method="dialog" class="modal-backdrop">
                 <button class="btn btn-sm btn-circle absolute right-2 top-2">✕</button>
               </form>
-              <h3 class="text-lg font-bold">Vídeo Tutorial</h3>
-              <div class="divider my-0"/>
+              <h3 class="text-2xl">Vídeo Tutorial</h3>
+              <div class="divider"/>
               <iframe
                 width="100%" height="600" src="https://www.youtube.com/embed/Qf0JEoYBuaM"
                 allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"/>

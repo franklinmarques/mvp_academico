@@ -19,5 +19,4 @@ defineProps({
       <li>{{ currentPage }}</li>
     </ul>
   </div>
-  <div class="divider mt-0"/>
 </template>

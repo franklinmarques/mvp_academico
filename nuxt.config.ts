@@ -9,6 +9,7 @@ export default defineNuxtConfig({
     '@nuxt/eslint',
     '@nuxt/icon',
     '@nuxt/image',
+    '@nuxtjs/color-mode'
   ],
   css: ['~/assets/css/main.css'],
   supabase: {

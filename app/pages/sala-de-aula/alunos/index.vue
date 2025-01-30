@@ -1,5 +1,7 @@
 <script setup lang="ts">
 
+import type {SalaAulaAluno} from "#shared/types";
+
 const client = useSupabaseClient();
 
 async function getAlunos() {
@@ -8,10 +10,10 @@ async function getAlunos() {
     .select('id,nome,matricula,email,email2')
     .order('id')
     .limit(10);
-  return data;
+  return data && data.length > 0 ? data : [];
 }
 
-const alunos = await getAlunos();
+const alunos: SalaAulaAluno[] = await getAlunos();
 </script>
 
 <template>
@@ -69,7 +71,7 @@ const alunos = await getAlunos();
         <td>{{ aluno.nome }}</td>
         <td>{{ aluno.matricula }}</td>
         <td>
-          <NuxtLink :to="'mailto:'+ aluno.email">{{ aluno.email }}</NuxtLink>
+          <a :href="'mailto:' + aluno.email">{{ aluno.email }}</a>
         </td>
         <td>{{ aluno.email2 }}</td>
         <td class="text-center">

@@ -1,5 +1,7 @@
 <script setup lang="ts">
 
+import type {SalaAulaResponsavel} from "#shared/types";
+
 const client = useSupabaseClient();
 
 async function getResponsaveis() {
@@ -11,7 +13,7 @@ async function getResponsaveis() {
   return data && data.length > 0 ? data : [];
 }
 
-const responsaveis: Responsavel[] = await getResponsaveis();
+const responsaveis: SalaAulaResponsavel[] = await getResponsaveis();
 
 </script>
 
